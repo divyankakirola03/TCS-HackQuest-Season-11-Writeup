@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/hackquest-banner.png"
+       alt="TCS HackQuest Season 11 Round 1 Write-ups"
+       width="100%">
+</p>
 # TCS HackQuest Season 11 — Round 1 Write-ups
 
 **Cybersecurity | Digital Forensics | Reverse Engineering | Web Security | Cryptographic Analysis**
