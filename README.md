@@ -1,105 +1,145 @@
 # TCS HackQuest Season 11 — Round 1 Write-ups
 
-A collection of technical write-ups documenting my learning, investigation methodologies and problem-solving approaches during **TCS HackQuest Season 11 – Round 1**.
+\<p align="center">
+&#x20; \<strong>Cybersecurity | Digital Forensics | Reverse Engineering | Web Security\</strong>
+\</p>
 
-This repository explores different cybersecurity concepts through challenge-based learning, including reverse engineering, digital forensics, web security, cryptographic analysis and security investigation.
-
-> **Disclaimer:** These write-ups focus on educational explanations, technical methodologies and concepts. Original competition flags and restricted challenge-specific information are intentionally excluded.
+\<p align="center">
+&#x20; A collection of technical write-ups documenting my journey, investigation methodologies and learnings from TCS HackQuest Season 11 — Round 1.
+\</p>
 
 ---
 
-## About the Competition
+## About This Repository
 
-TCS HackQuest is a cybersecurity competition designed to encourage participants to explore security concepts through practical challenges and problem-solving.
+This repository contains my technical documentation and learning notes from **TCS HackQuest Season 11 — Round 1**.
 
-During Round 1, I worked on multiple challenges that required analysing different types of data, understanding application behaviour and investigating underlying technical mechanisms.
+The challenges provided an opportunity to explore different cybersecurity domains through practical investigation, analytical problem-solving and technical experimentation.
 
-### Round 1 Highlights
+Each write-up focuses on the approach followed, the underlying technical concepts, relevant tools and key learnings.
 
-| Metric | Result |
-|---|---|
-| Challenges Solved | 9 |
-| Total Score | 1900 |
-| Round | 1 |
-| Competition | TCS HackQuest Season 11 |
+The objective is to document the investigation process and share educational insights with fellow cybersecurity enthusiasts.
+
+---
+
+## Competition Highlights
+
+| Detail            | Information             |
+| ----------------- | ----------------------- |
+| Competition       | TCS HackQuest Season 11 |
+| Round             | Round 1                 |
+| Challenges Solved | 9                       |
+| Total Score       | 1900                    |
+| Documentation     | 9 Technical Write-ups   |
 
 ---
 
 ## Challenge Write-ups
 
-The following write-ups document the investigation approaches and technical concepts explored during Round 1.
+Explore the individual challenge investigations below.
 
-| No. | Challenge | Technical Area | Documentation |
-|---|---|---|---|
-| 01 | Identity Leak | Certificate Analysis | Coming Soon |
-| 02 | Blank Signature | Signature Validation | Coming Soon |
-| 03 | Spin Your Luck | JavaScript Analysis | Coming Soon |
-| 04 | Murphy's Echoes | Digital Investigation | Coming Soon |
-| 05 | The Forgotten Agent | Information Analysis | Coming Soon |
-| 06 | Ink Doesn't Lie | Cache & Keyring Analysis | Coming Soon |
-| 07 | Cipher Spice | Reverse Engineering | [Read Write-up](Round-1/Cipher-Spice.md) |
-| 08 | Click Bait | Script & Malware Analysis | Coming Soon |
-| 09 | Built Different | Image Forensics | Coming Soon |
+| No. | Challenge           | Technical Domain        | Documentation                                   |
+| :-: | ------------------- | ----------------------- | ----------------------------------------------- |
+|  01 | Identity Leak       | Certificate Analysis    | [Read Write-up](Round-1/Identity-Leak.md)       |
+|  02 | Blank Signature     | Signature Validation    | [Read Write-up](Round-1/Blank-Signature.md)     |
+|  03 | Spin Your Luck      | JavaScript Analysis     | [Read Write-up](Round-1/Spin-Your-Luck.md)      |
+|  04 | Murphy's Echoes     | Digital Investigation   | [Read Write-up](Round-1/Murphys-Echoes.md)      |
+|  05 | The Forgotten Agent | Information Analysis    | [Read Write-up](Round-1/The-Forgotten-Agent.md) |
+|  06 | Ink Doesn't Lie     | Cache Analysis          | [Read Write-up](Round-1/Ink-Doesnt-Lie.md)      |
+|  07 | Cipher Spice        | Reverse Engineering     | [Read Write-up](Round-1/Cipher-Spice.md)        |
+|  08 | Click Bait          | Static Malware Analysis | [Read Write-up](Round-1/Click-Bait.md)          |
+|  09 | Built Different     | Image Forensics         | [Read Write-up](Round-1/Built-Different.md)     |
 
 ---
 
-## Technical Areas Explored
+## Technical Domains Explored
 
-### 1. Reverse Engineering
+### 1. Digital Forensics
+
+- Certificate and metadata analysis
+- Image investigation
+- Cache examination
+- Evidence analysis
+
+### 2. Reverse Engineering
+
 - Binary inspection
 - Function analysis
 - Disassembly
-- Bitwise operations
 - XOR transformations
+- Bitwise operations
 
-### 2. Digital Forensics
-- File inspection
-- Metadata analysis
-- Data investigation
-- Evidence examination
+### 3. Web Application Security
 
-### 3. Web Security
-- Application behaviour analysis
+- JavaScript inspection
+- Client-side application analysis
 - Input validation
-- Signature verification
-- Browser developer tools
+- Browser Developer Tools
+- Clipboard manipulation analysis
 
 ### 4. Cryptographic Analysis
+
 - Base64 encoding and decoding
 - XOR-based transformations
-- Reversible operations
-- Data interpretation
+- Repeating-key XOR
+- HMAC and HS256 fundamentals
+- Inverse transformations
 
-### 5. Script Analysis
-- JavaScript inspection
-- PowerShell script analysis
-- Encoded payload investigation
-- Safe static examination
+### 5. Malware and Script Analysis
+
+- Static PowerShell analysis
+- Suspicious webpage investigation
+- Script behaviour examination
+- Encoded payload analysis
 
 ---
 
-## Tools & Technologies
+## Tools and Technologies
 
 - Python
 - OpenSSL
+- JavaScript
+- PowerShell
 - Browser Developer Tools
 - Binary Analysis Tools
-- Disassemblers
-- PowerShell
-- Git & GitHub
+- Git and GitHub
+- Digital Forensics Techniques
 
 ---
 
-## Key Takeaways
+## Key Learnings
 
-Participating in this competition helped me strengthen my understanding of:
+Through these challenges, I strengthened my understanding of:
 
-- Practical cybersecurity investigation.
-- Analysing unfamiliar files and executables.
-- Understanding custom transformation algorithms.
+- Analysing unfamiliar files and executable programs.
+- Investigating suspicious webpage behaviour.
+- Understanding cryptographic transformations.
+- Examining digital metadata and structured information.
 - Identifying unusual application behaviour.
-- Applying structured problem-solving techniques.
+- Performing static analysis of suspicious scripts.
+- Applying systematic investigation methodologies.
 - Documenting technical findings clearly.
+
+---
+
+## Repository Structure
+
+```text
+TCS-HackQuest-Season-11-Writeup/
+│
+├── README.md
+│
+└── Round-1/
+    ├── Identity-Leak.md
+    ├── Blank-Signature.md
+    ├── Spin-Your-Luck.md
+    ├── Murphys-Echoes.md
+    ├── The-Forgotten-Agent.md
+    ├── Ink-Doesnt-Lie.md
+    ├── Cipher-Spice.md
+    ├── Click-Bait.md
+    └── Built-Different.md
+```
 
 ---
 
@@ -113,4 +153,14 @@ GitHub: [@divyankakirola03](https://github.com/divyankakirola03)
 
 ---
 
-*Learning through challenges. Understanding through investigation. Growing through cybersecurity.*
+## Disclaimer
+
+These write-ups are intended for educational and knowledge-sharing purposes. They document cybersecurity concepts, investigation methodologies and technical learnings from the competition.
+
+Original competition flags, sensitive information, private keys and restricted challenge artefacts are intentionally excluded.
+
+All investigations and demonstrations should be performed in authorised environments.
+
+---
+
+\<p align="center">   \<strong>Learning through challenges. Understanding through investigation. Growing through cybersecurity.\</strong> \</p>
