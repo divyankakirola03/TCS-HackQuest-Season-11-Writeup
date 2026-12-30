@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hackquest-banner.png"
+  <img src="./assets/TCS-Banner.png"
        alt="TCS HackQuest Season 11 Round 1 Write-ups"
        width="100%">
 </p>
